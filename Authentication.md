@@ -1,0 +1,132 @@
+# Authentication
+
+Authentication refers to the application's login and logout system, and to verifying that actions are performed by a valid, logged-in user. Authentication controls ensure that all actions are taken by a legitimate user with access to the application. All application functionality should verify that user requests are tied to an active session.
+
+Attempt to login to the application with valid and invalid credentials, observing the results. Incrementally remove or modify cookies and authentication headers to identify which tokens influence the user's access to the application.
+
+
+## Login and Account Management
+
+### Missing authentication checks
+
+> *OWASP - A2:2017*
+
+Verify that all pages and resources require authentication except those
+specifically intended to be public. If possible, specifically exclude
+public pages from authentication middleware rather than applying
+authentication checks manually to all routes.
+
+### Credential handling
+
+Make sure credentials are never sent in plaintext channels. Credentials
+should only ever be transmitted directly to the relevant party, and not
+stored or proxied through an intermediate application. Sensitive tokens
+should not be sent in the URL.
+
+Do not attempt to prevent users from copying and pasting credentials
+into the application; this behavior discourages usage of secure password
+managers.
+
+### Password hashing
+
+Passwords must be hashed using an appropriate algorithm before being
+stored. Acceptable algorithms include:
+
+- Bcrypt (cost 12 or greater)
+- Scrypt (default parameters)
+- PBKDF2 (greater than 100,000 iterations)
+
+### Password strength
+
+When creating or changing user passwords, the application should perform
+checks for password complexity and reuse of previous credentials.
+Complexity checks may be performed client side in order to provide
+immediate user feedback.
+
+Do not require users to regularly update passwords, as this results in
+weaker passwords overall (see [*NIST's new password rules – what you need
+to know* from Sophos](https://nakedsecurity.sophos.com/2016/08/18/nists-new-password-rules-what-you-need-to-know/)).
+
+### Password reset
+
+Assess the security of the password-reset mechanism, focusing on the
+following major features:
+
+* Password reset emails should include a link with an unguessable
+  token that expires after a short period of time. Emails and logs
+  should never disclose plaintext passwords, temporary or otherwise.
+
+* Password reset functionality cannot be used to bypass other security
+  features such as multi-factor authentication or account lockout.
+
+### Account management
+
+Account management actions include changing passwords, changing primary
+or recovery email addresses, and adding or removing multi-factor
+authentication. All account management functions should:
+
+-   Require that full authentication is performed using existing
+    credentials (password and possible second factor) before performing
+    changes.
+-   Send an email to the existing primary email address notifying the
+    user of the change and providing follow-up steps in the case of
+    compromise.
+
+### Multi-stage or multi-factor authentication
+
+If the application offers multi-factor authentication, audit the
+implementation to ensure that no authentication stage can be skipped or
+bypassed.
+
+### Impersonation
+
+If the application allows administrators to impersonate other users,
+test this functionality for authorization and access control issues.
+
+### Single-Sign On
+
+If the application implements a third-party authentication mechanism
+such as OAuth or SAML, review the implementation for the following
+issues:
+
+-   Weak or modifiable cryptographic parameters
+-   Replay of cryptographic messages
+-   Bypass of authentication through token manipulation or third-party impersonation
+-   Common issues with implementations of standards (e.g. [SAML Signature
+    Wrapping](https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/somorovsky))
+
+## Session Management
+
+### Implementation
+
+Determine what session management mechanism is used: framework-provided,
+application-specific, or external to the application.
+
+For third-party libraries, review known vulnerabilities or
+implementation issues.
+
+If the application implements its own session management, check for
+common issues such as weak cryptographic primitives or unauthenticated
+ciphertext (see *Cryptography*).
+<!-- TODO: xlink -->
+
+### Session token predictability
+
+Determine if the session management token is meaningful and/or
+predictable. Session tokens should be unguessable and random, in order
+to prevent attackers from impersonating other users.
+
+### Session token invalidation
+
+Verify that an account's active sessions are revoked when the user logs
+out and when the account is deleted, deactivated, or banned.
+
+### Session fixation
+
+Check that a new, unguessable session token is generated with each
+login.
+
+### Session token disclosure
+
+Verify that session tokens are never disclosed in URLs, error messages,
+or logs.
