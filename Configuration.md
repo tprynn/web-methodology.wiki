@@ -16,9 +16,9 @@ All web applications should be deployed with a valid TLS certificate signed by a
 
 ## Dependencies and patching
 
-Enumerate software versions for all dependencies. Check for known vulnerabilities in third-party software using databases such as [CVE Details](https://www.cvedetails.com/), or with automatic checkers like [nsp for Node](https://nodesecurity.io/opensource) or [bundle-audit for Ruby](https://github.com/rubysec/bundler-audit).
-
 > *OWASP – A9:2017*
+
+Enumerate software versions for all dependencies. Check for known vulnerabilities in third-party software using databases such as [CVE Details](https://www.cvedetails.com/), or with automatic checkers like [nsp for Node](https://nodesecurity.io/opensource) or [bundle-audit for Ruby](https://github.com/rubysec/bundler-audit).
 
 ## Infrastructure
 
