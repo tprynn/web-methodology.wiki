@@ -3,7 +3,7 @@ Authentication refers to the application's login and logout system, and to verif
 Attempt to login to the application with valid and invalid credentials, observing the results. Incrementally remove or modify cookies and authentication headers to identify which tokens influence the user's access to the application.
 
 
-## Login and Account Management
+## Login, Identity, and Account Management
 
 ### Missing authentication checks
 
