@@ -79,3 +79,7 @@ third parties.
 Audit proxied responses for the presence of sensitive data such as
 server objects, internal identifiers, or accidental source code
 disclosure.
+
+## Next Section
+
+Continue to [[Authentication]].
