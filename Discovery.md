@@ -37,4 +37,4 @@ Determine if features such as input validation, debug functionality, or access t
 
 ## Next Section
 
-Continue to [Configuration].
+Continue to [[Configuration]].
