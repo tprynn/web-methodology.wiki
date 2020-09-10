@@ -39,13 +39,13 @@ Source code repositories should not contain secrets such as passwords
 and certificates for the application. Instead, store these in a separate
 location with appropriate access controls. This prevents malicious
 access to the source repository (for example, through theft of a
-developer’s machine or credentials) from resulting in a compromise of
+developer's machine or credentials) from resulting in a compromise of
 the application.
 
 ### Backdoors
 
 The application should not contain any hard-coded secrets or hidden,
-“backdoor” routes that allow developer or company access. These routes
+"backdoor" routes that allow developer or company access. These routes
 should be removed or have strong access controls applied.
 
 ### Logging and Monitoring
