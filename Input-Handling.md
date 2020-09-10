@@ -12,13 +12,12 @@ commonly, via string concatenation). This will generally result in
 complete compromise of the data in the database, and can often result in
 compromise of the underlying operating system.
 
-Test all parameters for the possibility of SQL Injection. For more
-information on this vulnerability, see [OWASP's *SQL Injection*
-article](https://www.owasp.org/index.php/SQL_Injection).
-
+Test all parameters for the possibility of SQL Injection.
 If source code is available, audit all SQL queries for injectable
-parameters. If any vulnerable queries are discovered, verify the issue
-if possible.
+parameters. For more information on this vulnerability, see [OWASP's
+*SQL Injection* article](https://www.owasp.org/index.php/SQL_Injection).
+
+
 
 ### NoSQL injection
 
