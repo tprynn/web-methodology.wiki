@@ -1,5 +1,3 @@
-# Authentication
-
 Authentication refers to the application's login and logout system, and to verifying that actions are performed by a valid, logged-in user. Authentication controls ensure that all actions are taken by a legitimate user with access to the application. All application functionality should verify that user requests are tied to an active session.
 
 Attempt to login to the application with valid and invalid credentials, observing the results. Incrementally remove or modify cookies and authentication headers to identify which tokens influence the user's access to the application.
