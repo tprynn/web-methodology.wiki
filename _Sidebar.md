@@ -1,4 +1,4 @@
-[[Home]]
+[[Overview|Home]]
 
 1. [[Discovery]]
 2. [[Configuration]]
