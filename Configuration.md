@@ -1,4 +1,3 @@
-# Configuration
 
 > *OWASP – A6:2017*
 
@@ -22,15 +21,15 @@ All web applications should be deployed with a valid TLS certificate signed by a
 
 Enumerate software versions for all dependencies. Check for known vulnerabilities in third-party software using databases such as [CVE Details](https://www.cvedetails.com/), or with automatic checkers like [`nsp` for Node](https://nodesecurity.io/opensource) or [`bundle-audit` for Ruby](https://github.com/rubysec/bundler-audit).
 
-# Infrastructure
+## Infrastructure
 
 Check whether supporting systems such as databases are exposed to the Internet by scanning the relevant IP addresses, hostnames, or ports from an unprivileged network. Any such services should be firewalled.
 
-## Administrative endpoints
+### Administrative endpoints
 
 Attempt to browse to and login to administrative endpoints from an unprivileged network. Best practice for administrative functionality is to restrict public access, for example by only being accessible over a secure VPN. If standard administrative functionality is discovered (e.g. Apache Tomcat's Manager), check that default credentials are not in use.
 
-## Firewalls
+### Firewalls
 
 If the application is intended to be accessed through a load-balancer, security service, or other proxy, it should not be directly accessible. Attempt to navigate directly to the application to verify that this functionality cannot be bypassed.
 
