@@ -128,3 +128,7 @@ login.
 
 Verify that session tokens are never disclosed in URLs, error messages,
 or logs.
+
+## Next Section
+
+Continue to [[Authorization]].
