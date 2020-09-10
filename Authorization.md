@@ -1,5 +1,3 @@
-# Authorization
-
 > *OWASP – A5:2017*
 
 Authorization controls refer to an application's functionality for verifying user roles and permissions. Authorization controls ensure safe access to the application, the data within, the ability to change the system, and more. Every functional piece of the application should have a set of authorization controls that encompass the use cases surrounding it, and prevents unauthorized users from accessing the protected functionality.
@@ -76,3 +74,7 @@ functionality. Rate limiting is most useful for highly sensitive,
 unauthenticated actions (login and account recovery). However, efforts
 to implement and promote multi-factor authentication are almost always
 more worthwhile.
+
+## Next Section
+
+Continue to [[Frontend Attacks]].
