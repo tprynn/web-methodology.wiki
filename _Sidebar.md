@@ -1,4 +1,5 @@
-1. [[Overview]]
+[[Home]]
+
 2. [[Discovery]]
 3. [[Configuration]]
 4. [[Design]]
