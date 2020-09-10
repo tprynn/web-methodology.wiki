@@ -1,6 +1,13 @@
 # Table of Contents
 
-TKTK
+1. [[Discovery]]
+2. [[Configuration]]
+3. [[Design]]
+4. [[Authentication]]
+5. [[Authorization]]
+6. [[Frontend Attacks]]
+7. [[Input Handling]]
+8. [[Cryptography]]
 
 # About the methodology
 
