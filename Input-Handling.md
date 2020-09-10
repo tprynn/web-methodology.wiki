@@ -260,8 +260,8 @@ sanitization is effective and cannot be bypassed:
 
 -   If the sanitization is applied in stages, a later stage may strip
     characters interspersed in an earlier banned phrase. For example, if
-    `<script>`; and `<iframe>`; are removed consecutively,
-    `<scr<iframe>ipt>`; will bypass the filter.
+    `<script>` and `<iframe>` are removed consecutively,
+    `<scr<iframe>ipt>` will bypass the filter.
 
 -   If processing such as unescaping is performed after sanitization,
     escaped characters may bypass the sanitization.
