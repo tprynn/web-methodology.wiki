@@ -301,3 +301,7 @@ If the application returns user input in HTTP headers, test if it is
 possible to inject new lines and content. If it is possible to target
 other users with this issue, attempt to inject two newlines to terminate
 the headers, then include an XSS payload to start the body.
+
+## Next Section
+
+Continue to [[Cryptography]].
