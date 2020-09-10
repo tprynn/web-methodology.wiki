@@ -63,3 +63,9 @@ headers should also be audited.
 
 Every HTTP response should contain a Content-Type header specifying the
 correct, valid [MIME type](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types).
+
+
+
+## Next Section
+
+Continue to [[Design]].
