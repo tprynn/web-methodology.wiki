@@ -1,5 +1,3 @@
-# Discovery
-
 ## Background
 
 ### Documentation
