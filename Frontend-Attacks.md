@@ -111,3 +111,7 @@ keystrokes to the application.
 
 Verify that the application returns the `X-Frame-Options` header with a
 value of `DENY` or `SAMEORIGIN` with every response.
+
+## Next Section
+
+Continue to [[Input Handling]].
