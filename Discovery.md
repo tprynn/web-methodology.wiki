@@ -33,3 +33,8 @@ Perform automated spidering of the application and reconcile coverage with route
 ### Client-side protections
 
 Determine if features such as input validation, debug functionality, or access to administrative routes are enforced client-side only. Any feature with impact on the application's security should be validated in the backend.
+
+
+## Next Section
+
+Continue to [Configuration].
