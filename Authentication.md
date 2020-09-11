@@ -105,8 +105,7 @@ implementation issues.
 
 If the application implements its own session management, check for
 common issues such as weak cryptographic primitives or unauthenticated
-ciphertext (see *Cryptography*).
-<!-- TODO: xlink -->
+ciphertext (see [[Cryptography]]).
 
 ### Session token predictability
 
