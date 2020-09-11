@@ -184,11 +184,7 @@ returns them to user, attempt to insert a cell with the content `=cmd|'
 /C calc'!A0`.
 
 The following regular expression checks for dangerous characters when
-applied to a cell's content:
-
-~~~
-$[=+\\-@]
-~~~
+applied to a cell's content: `$[=+\-@]`.
 
 
 ### Archive decompression
@@ -292,7 +288,7 @@ Transfer-Encoding headers differently. In this case, it is possible to
 confuse the application server about where user requests start and end
 and inject malicious data into requests or responses for other users.
 
-Use the HTTP Request Smuggler Burp plugin to test for mishandling of
+Use the [HTTP Request Smuggler](https://github.com/portswigger/http-request-smuggler) Burp plugin to test for mishandling of
 Content-Length / Transfer-Encoding headers.
 
 ### HTTP response splitting
