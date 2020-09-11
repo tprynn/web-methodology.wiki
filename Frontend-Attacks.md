@@ -108,8 +108,9 @@ routed to a UI control on the embedded page. By doing this, attackers
 can cause users to unknowingly click on arbitrary UI elements or send
 keystrokes to the application.
 
-Verify that the application returns the `X-Frame-Options` header with a
-value of `DENY` or `SAMEORIGIN` with every response.
+Verify that the application uses the `X-Frame-Options` header or a CSP
+with the [`frame-ancestors`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/frame-ancestors)
+directive in order to deny framing by other sites.
 
 ## Next Section
 
