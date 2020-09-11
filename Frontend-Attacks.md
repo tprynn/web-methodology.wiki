@@ -72,8 +72,7 @@ A websocket is a real-time communication channel between a client (generally, a 
 
 If the application uses websockets for any functionality, verify that it checks the Origin header on the websocket connection request. If the origin is not checked, a connection can be opened from a malicious page in a user's browser and exploited similarly to CSRF.
 
-Websocket functionality should also be audited for standard Authentication, Authorization, and Input Handling vulnerabilities.
-<!-- TODO: links between sections -->
+Websocket functionality should also be audited for standard [[Authentication]], [[Authorization]], and [[Input Handling]] vulnerabilities.
 
 ## Miscellaneous
 
