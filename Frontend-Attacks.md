@@ -52,7 +52,7 @@ Browsers contain a number of APIs allowing for cross-site client-side communicat
 
 Cross-Site Request Forgery (CSRF) is a type of attack that occurs when a user loads or interacts with an untrusted web site while logged into a vulnerable application in the same browser. The untrusted web site can cause the user's browser to submit requests (including the user's cookies) to any other site; vulnerable sites cannot differentiate between a legitimate request from the user and malicious requests submitted by other sites. Because an attacker cannot directly steal response data, CSRF attacks primarily target requests that a user would use to perform an action within the application (called "state-changing requests").
 
-Verify that the application employs working CSRF protections, that all state-changing routes have CSRF protection applied, and that no GET or HEAD routes allow state-changing functionality.
+Verify that the application employs working CSRF protections, that all state-changing routes have CSRF protection applied, and that no GET or HEAD routes allow state-changing functionality. See [OWASP's *Cross-Site Request Forgery Prevention Cheat Sheet*](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html).
 
 ### CORS
 
