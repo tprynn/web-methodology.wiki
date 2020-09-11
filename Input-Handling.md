@@ -14,8 +14,8 @@ compromise of the underlying operating system.
 
 Test all parameters for the possibility of SQL Injection.
 If source code is available, audit all SQL queries for injectable
-parameters. For more information on this vulnerability, see [OWASP's
-*SQL Injection* article](https://www.owasp.org/index.php/SQL_Injection).
+parameters. For more information on this vulnerability, see [PortSwigger's
+*SQL injection* article](https://portswigger.net/web-security/sql-injection).
 
 
 
@@ -40,8 +40,8 @@ command of their choosing.
 
 Thoroughly audit any application functionality that is implemented using
 shell commands for the possibility of user input being used in the
-command. For more information, see [OWASP's *Command Injection*
-article](https://www.owasp.org/index.php/Command_Injection).
+command. For more information, see [PortSwigger's *OS command injection*
+article](https://portswigger.net/web-security/os-command-injection).
 
 ### Template injection
 
