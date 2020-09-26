@@ -21,7 +21,7 @@ If the application allows file uploads, all user-uploaded content should be retu
 
 ### DOM XSS
 
-DOM (Document Object Model) XSS refers to any situation where XSS occurs as a result of client-side JavaScript unsafely handling some data on the client side, such as an API response or the URL anchor (`location.hash`). Test for DOM XSS concurrently with other types, but be aware that some HTML elements will not be evaluated when inserted into the DOM using JavaScript, including `<script>` elements. Test using a payload such as `'"><img src=x onerror='alert(/xss/)'>`, which will evaluate in many situations regardless of how the input is rendered.
+DOM (Document Object Model) XSS refers to any situation where XSS occurs as a result of client-side JavaScript unsafely handling some data on the client side, such as an API response or the URL anchor (`location.hash`). Test for DOM XSS concurrently with other types, but be aware that some HTML elements will not be evaluated when inserted into the DOM using JavaScript, including `<script>` elements. Test using a payload such as `'"><img src=x onerror='alert(/xss/)'>`, which will evaluate in many situations regardless of how the input is rendered. A tool such as NCC Group's [tracy](https://github.com/nccgroup/tracy) may assist in identifying input sources which are likely to lead to exploitable vulnerabilities.
 
 DOM XSS can be reflected or stored.
 
