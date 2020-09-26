@@ -20,6 +20,13 @@ issues in those technologies and in any dependencies. Read source code
 to discover how application routes are defined, and enumerate a list of
 all application routes.
 
+Making effective use of source code during application testing dramatically improves
+the quality of the testing that can be performed. Testers should use source code to:
+
+* Identify the code patterns used for authentication and authorization across the application's routes, and systematically search for any routes with missing or incorrect authentication and authorization checks [See *Code Patterns for API Authorization: Designing for Security*](https://research.nccgroup.com/2020/04/21/code-patterns-for-api-authorization-designing-for-security/)
+* After finding a vulnerability through dynamic testing, find the source of the vulnerability in source code. Use the code pattern to discover other code locations performing similar unsafe functionality.
+* Efficiently identify or rule out bypasses to common security controls such as input validation, rather than performing blind testing.
+
 ## Application Mapping
 
 ### Traffic and usage
@@ -28,7 +35,7 @@ Analyze normal use case functionality and capture the client-server interactions
 
 ### Spidering
 
-Perform automated spidering of the application and reconcile coverage with routes discovered above. Note routes that accept parameters for later testing. Automated spidering should be used with caution, as the spider may attempt to access resources that might modify application state.
+When source code is not available, "spidering" can assist in identifying application routes for further testing. (Spidering means using any automated web crawling tool to discover and visit links in a web application.) Spidering should be used with caution, as the crawler may attempt to access resources that might modify application state.
 
 ### Client-side protections
 
