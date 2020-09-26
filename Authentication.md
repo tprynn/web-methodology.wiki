@@ -93,6 +93,8 @@ issues:
 -   Common issues with implementations of standards (e.g. [SAML Signature
     Wrapping](https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/somorovsky))
 
+For more information, see [*How to Hunt Bugs in SAML; a Methodology* by epi](https://epi052.gitlab.io/notes-to-self/blog/2019-03-07-how-to-test-saml-a-methodology/) and [*Penetration Tester's Guide to Evaluating OAuth 2.0* by Maxfield Chen](https://maxfieldchen.com/posts/2020-05-17-penetration-testers-guide-oauth-2.html).
+
 ## Session Management
 
 ### Implementation
