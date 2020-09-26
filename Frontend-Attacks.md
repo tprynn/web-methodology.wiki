@@ -16,12 +16,12 @@ Stored XSS occurs when the application accepts input from an end user, stores it
 
 In the case of stored XSS, the attacker generally does not need to leverage an element of social engineering (in the form of a link to click on or an email), increasing the likelihood of victims being exposed to the exploit code. A user may fall victim to the attack just by using the application.
 
-If the application allows file uploads, all user-uploaded content should be returned with the following header that instructs the browser to download (rather than display) the content: `Content-Disposition: Attachment`. Otherwise, check that the filename, extension, and file contents are all handled securely to prevent XSS.
+If the application allows file uploads, all user-uploaded content should be returned with the `Content-Disposition: Attachment` header that instructs the browser to download (rather than display) the content. Otherwise, check that the filename, extension, and file contents are all handled securely to prevent XSS.
 
 
 ### DOM XSS
 
-DOM (Document Object Model) XSS refers to any situation where XSS occurs as a result of client-side JavaScript unsafely handling some data on the client side, such as an API response or the URL anchor (`location.hash`). Test for DOM XSS concurrently with other types, but be aware that some HTML elements will not be evaluated when inserted into the DOM using JavaScript, including `&lt;script&gt;` elements. Test using a payload such as `'"&gt;&lt;img src=x onerror='alert(/xss/)'&gt;`, which will evaluate in many situations regardless of how the input is rendered.
+DOM (Document Object Model) XSS refers to any situation where XSS occurs as a result of client-side JavaScript unsafely handling some data on the client side, such as an API response or the URL anchor (`location.hash`). Test for DOM XSS concurrently with other types, but be aware that some HTML elements will not be evaluated when inserted into the DOM using JavaScript, including `<script>` elements. Test using a payload such as `'"><img src=x onerror='alert(/xss/)'>`, which will evaluate in many situations regardless of how the input is rendered.
 
 DOM XSS can be reflected or stored.
 
