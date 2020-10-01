@@ -54,7 +54,7 @@ Cross-Site Request Forgery (CSRF) is a type of attack that occurs when a user lo
 
 Verify that the application employs working CSRF protections, that all state-changing routes have CSRF protection applied, and that no GET or HEAD routes allow state-changing functionality. See [OWASP's *Cross-Site Request Forgery Prevention Cheat Sheet*](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html).
 
-Note that the growing deployment of [SameSite cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite) in modern browsers means that cross-site requests will continue to become more limited in the future, and may eventually be "secure by default" for most common CSRF scenarios.
+Note that the growing deployment of [SameSite cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite) in modern browsers means that ["credentialed"](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials) cross-site requests will continue to become more limited in the future, and may eventually be "secure by default" for most common CSRF scenarios.
 
 ### CORS
 
