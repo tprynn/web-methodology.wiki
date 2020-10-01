@@ -39,7 +39,9 @@ stored. Acceptable algorithms include:
 When creating or changing user passwords, the application should perform
 checks for password complexity and reuse of previous credentials.
 Complexity checks may be performed client side in order to provide
-immediate user feedback.
+immediate user feedback. A tool such as [zxcvbn](https://github.com/dropbox/zxcvbn)
+should be used where possible instead of implementing hard requirements
+on password length or character classes. 
 
 Do not require users to regularly update passwords, as this results in
 weaker passwords overall (see [*NIST's new password rules – what you need
