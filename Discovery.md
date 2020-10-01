@@ -23,7 +23,7 @@ all application routes.
 Making effective use of source code during application testing dramatically improves
 the quality of the testing that can be performed. Testers should use source code to:
 
-* Identify the code patterns used for authentication and authorization across the application's routes, and systematically search for any routes with missing or incorrect authentication and authorization checks (See [*Code Patterns for API Authorization: Designing for Security*](https://research.nccgroup.com/2020/04/21/code-patterns-for-api-authorization-designing-for-security/))
+* Identify the code patterns used for authentication and authorization across the application's routes, and systematically search for any routes with missing or incorrect authentication and authorization checks (see [*Code Patterns for API Authorization: Designing for Security*](https://research.nccgroup.com/2020/04/21/code-patterns-for-api-authorization-designing-for-security/)).
 * After finding a vulnerability through dynamic testing, find the source of the vulnerability in source code. Use the code pattern to discover other code locations performing similar unsafe functionality.
 * Efficiently identify or rule out bypasses to common security controls such as input validation, rather than performing blind testing.
 
