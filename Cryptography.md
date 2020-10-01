@@ -29,7 +29,7 @@ verify that IVs are generated using a secure random number generator.
 
 ### Lack of parameter validation
 
-Some cryptographic algorithms (most commonly, symmetric algorithms such
+Some cryptographic algorithms (most commonly, asymmetric algorithms such
 as Diffie-Hellman) require parameters to be exchanged between parties.
 However, not all parameter values are allowed; some malicious parameters
 can completely eliminate the security of the algorithm if used.
