@@ -54,14 +54,14 @@ application's logical limitations. For example, a user of a stock
 trading application should not be able to buy a stock without enough
 money in their account.
 
-## Business logic bypasses
+### Business logic bypasses
 
 Verify that input and access limitations imposed by the business
 on the application (such as daily transaction limits, sequencing of
 tasks, or access to premium features) are explicitly checked for
 each relevant route.
 
-## Rate limiting
+### Rate limiting
 
 If the application performs rate limiting, verify that the rate
 limiting is effective and cannot be trivially bypassed (for example,
@@ -72,8 +72,8 @@ untargeted attacks. Engineering teams can help provide useful context
 on whether a lack of rate limiting is relevant for any specific application
 functionality. Rate limiting is most useful for highly sensitive,
 unauthenticated actions (login and account recovery). However, efforts
-to implement and promote multi-factor authentication are almost always
-more worthwhile.
+to detect attacks and proactively protect users, or to implement and
+promote multi-factor authentication are almost always more worthwhile.
 
 ## Next Section
 
