@@ -10,9 +10,12 @@ Attempt to login to the application with valid and invalid credentials, observin
 > *OWASP - A2:2017*
 
 Verify that all pages and resources require authentication except those
-specifically intended to be public. If possible, specifically exclude
-public pages from authentication middleware rather than applying
-authentication checks manually to all routes.
+specifically intended to be public. From a development perspective, it is
+most secure to specifically exclude public pages from authentication
+middleware rather than applying authentication checks manually to all routes.
+From an auditing perspective, identify the code pattern used for authentication
+and systematically check routes where authentication is not required in order
+to identify missing authentication checks.
 
 ### Credential handling
 
@@ -47,17 +50,23 @@ Do not require users to regularly update passwords, as this results in
 weaker passwords overall (see [*NIST's new password rules – what you need
 to know* from Sophos](https://nakedsecurity.sophos.com/2016/08/18/nists-new-password-rules-what-you-need-to-know/)).
 
-### Password reset
+### Password reset & account recovery
 
-Assess the security of the password-reset mechanism, focusing on the
+Assess the security of the account recovery mechanism, focusing on the
 following major features:
 
 * Password reset emails should include a link with an unguessable
   token that expires after a short period of time. Emails and logs
   should never disclose plaintext passwords, temporary or otherwise.
 
-* Password reset functionality cannot be used to bypass other security
+* Account recovery functionality cannot be used to bypass other security
   features such as multi-factor authentication or account lockout.
+
+* Alternative recovery flows (e.g. answering "security questions") should
+  be discouraged as these flows are less secure than email-based reset in
+  the large majority of cases (see [*Secrets, Lies, and Account Recovery:
+  Lessons from the Use of Personal Knowledge Questions at Google* by
+  Bonneau et al.](http://static.googleusercontent.com/media/research.google.com/en/us/pubs/archive/43783.pdf)).
 
 ### Account management
 
