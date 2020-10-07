@@ -117,7 +117,13 @@ ciphertext (see [[Cryptography]]).
 
 Determine if the session management token is meaningful and/or
 predictable. Session tokens should be unguessable and random, in order
-to prevent attackers from impersonating other users.
+to prevent attackers from impersonating other users. This type of token
+is called an "opaque" token.
+
+The alternative to opaque tokens is signed cryptographic tokens (e.g. JWT
+or the default implementation in [Rails](https://guides.rubyonrails.org/security.html#session-storage)).
+Regardless of the token type, an attacker must not be able to guess or
+forge a token for any other user.
 
 ### Session token invalidation
 
