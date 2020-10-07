@@ -246,8 +246,8 @@ strings, check for the possibility of bypasses:
 
 -   It may be possible to construct a malicious input without any banned
     characters if the denylist is not exhaustive. For example, XSS can
-    be achieved in many situations with extremely restricted character
-    sets.
+    be achieved in many situations with [highly restricted character
+    sets](https://portswigger.net/web-security/cross-site-scripting/cheat-sheet#restricted-characters).
 
 -   If processing such as unescaping is performed after the denylist,
     escaped characters may bypass the denylist.
