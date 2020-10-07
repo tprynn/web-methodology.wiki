@@ -71,7 +71,9 @@ provided to these functions represents a direct path to arbitrary code
 execution.
 
 Audit the application for usage of unsafe evaluation. The specific
-vulnerable functions are language- and library- dependent.
+vulnerable functions are language- and library- dependent. The language-specific
+[rulesets](https://semgrep.dev/explore) created for the [Semgrep](https://semgrep.dev/)
+static analysis tool may provide a useful starting point.
 
 ### Unsafe deserialization
 
