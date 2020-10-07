@@ -107,7 +107,7 @@ Determine what session management mechanism is used: framework-provided,
 application-specific, or external to the application.
 
 For third-party libraries, review known vulnerabilities or
-implementation issues.
+implementation issues (for example, see [Pragmatic Web Security's *JWT Security Cheat Sheet*](https://pragmaticwebsecurity.com/files/cheatsheets/jwt.pdf) [PDF]).
 
 If the application implements its own session management, check for
 common issues such as weak cryptographic primitives or unauthenticated
@@ -124,10 +124,18 @@ to prevent attackers from impersonating other users.
 Verify that an account's active sessions are revoked when the user logs
 out and when the account is deleted, deactivated, or banned.
 
+For most applications, long-lived session tokens are acceptable. Expiring
+sessions over extremely short periods of time (e.g. one hour or one day)
+generally does not offer security benefits and instead makes users accustomed
+to regularly entering credentials, meaning they are less likely to maintain
+awareness if targeted by a phishing attack.
+
 ### Session fixation
 
 Check that a new, unguessable session token is generated with each
-login.
+login. If the application uses a user-supplied token when creating a new
+session, [session fixation](https://en.wikipedia.org/wiki/Session_fixation)
+attacks can occur.
 
 ### Session token disclosure
 
