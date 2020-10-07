@@ -116,7 +116,7 @@ ciphertext (see [[Cryptography]]).
 ### Session token predictability
 
 Determine if the session management token is meaningful and/or
-predictable. The simplest, easiest-to-secure session tokens implementations use
+predictable. The simplest, easiest-to-secure session token implementations use
 an unguessable random value stored in the database. This type of token
 is called an "opaque" token.
 
