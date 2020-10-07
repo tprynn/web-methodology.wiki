@@ -63,17 +63,22 @@ Base](https://portswigger.net/knowledgebase/issues/details/00200308_clientsidete
 
 ## Unsafe Functions
 
+Audit the application for usage of unsafe functions (evaluation and deserialization). The specific
+vulnerable functions are language- and library- dependent.
+
+Using static analysis tools can be highly helpful in this area by enumerating
+call sites for further auditing. The language-specific [rulesets](https://semgrep.dev/explore)
+created for the [Semgrep](https://semgrep.dev/) static analysis tool may
+provide a useful starting point. Some languages have free, security-focused
+static analysis tools such as [Brakeman](https://brakemanscanner.org/) for
+Ruby and [Bandit](https://github.com/PyCQA/bandit) for Python. 
+
 ### `Eval()`
 
 Almost every programming language includes functionality to evaluate or
 execute an arbitrary string as source code at runtime. User input
 provided to these functions represents a direct path to arbitrary code
 execution.
-
-Audit the application for usage of unsafe evaluation. The specific
-vulnerable functions are language- and library- dependent. The language-specific
-[rulesets](https://semgrep.dev/explore) created for the [Semgrep](https://semgrep.dev/)
-static analysis tool may provide a useful starting point.
 
 ### Unsafe deserialization
 
@@ -84,9 +89,6 @@ The object can then be stored or transmitted, and reconstituted later.
 In most cases, this includes the dynamic portions of the object, such as
 executable code. If user input is provided to an unsafe deserialization
 function, arbitrary code execution is likely to occur.
-
-Audit the application for usage of unsafe deserialization. The specific
-vulnerable functions are language- and library- dependent.
 
 ## File Handling
 
