@@ -274,7 +274,7 @@ Discuss with the client before attempting to validate issues that may
 cause excessive processing time or application outages. These types of
 issues include, but are not limited to:
 
--   Unsafe regular expressions
+-   Unsafe regular expressions ([OWASP](https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS))
 
 -   Server-side file handling
 
