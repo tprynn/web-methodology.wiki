@@ -106,7 +106,12 @@ issues:
 
 Sites making use of OAuth must take extreme care to strictly validate redirect URLs (both in the `redirect_uri` OAuth parameter and throughout the application), or risk leaking authentication tokens to attacker-controlled sites via uncontrolled redirects.
 
-For more information, see [*How to Hunt Bugs in SAML; a Methodology* by epi](https://epi052.gitlab.io/notes-to-self/blog/2019-03-07-how-to-test-saml-a-methodology/), [*Penetration Tester's Guide to Evaluating OAuth 2.0* by Maxfield Chen](https://maxfieldchen.com/posts/2020-05-17-penetration-testers-guide-oauth-2.html), and [*OAuth 2.0 Security Best Current Practice*](https://tools.ietf.org/html/draft-ietf-oauth-security-topics).
+For more information, see:
+
+* [*How to Hunt Bugs in SAML; a Methodology* by epi](https://epi052.gitlab.io/notes-to-self/blog/2019-03-07-how-to-test-saml-a-methodology/)
+* [*Penetration Tester's Guide to Evaluating OAuth 2.0* by Maxfield Chen](https://maxfieldchen.com/posts/2020-05-17-penetration-testers-guide-oauth-2.html)
+* [*OAuth 2.0 authentication vulnerabilities* on Portswigger's Web Security Academy](https://portswigger.net/web-security/oauth)
+* [*OAuth 2.0 Security Best Current Practice*](https://tools.ietf.org/html/draft-ietf-oauth-security-topics).
 
 ## Session Management
 
