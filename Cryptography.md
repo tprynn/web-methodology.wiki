@@ -5,7 +5,8 @@
 Whenever encryption is performed, the resulting ciphertext must be
 authenticated to prevent tampering. Verify that the application uses an
 authenticated mode or applies a secure HMAC to any ciphertext, and that
-the HMAC is verified before performing any operations on the ciphertext.
+the HMAC is verified before performing any operations on the ciphertext
+(see [*The Cryptographic Doom Principle* by Moxie Marlinspike](https://moxie.org/2011/12/13/the-cryptographic-doom-principle.html)).
 
 ### Weak block cipher mode
 
