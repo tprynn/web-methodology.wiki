@@ -18,6 +18,7 @@ Also: [Google Sheets version for test tracking](https://docs.google.com/spreadsh
      - [[Non-web applications and alternate endpoints|Configuration#non-web-applications-and-alternate-endpoints]]
      - [[TLS configuration|Configuration#tls-configuration]]
      - [[Certificate Validity|Configuration#certificate-validity]]
+     - [[Mutual TLS|Configuration#mutual-tls]]
    * [[Dependencies and patching|Configuration#dependencies-and-patching]]
    * [[Infrastructure|Configuration#infrastructure]]
      - [[Administrative endpoints|Configuration#administrative-endpoints]]
