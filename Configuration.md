@@ -15,6 +15,12 @@ Scan for TLS misconfigurations using a tool like [`sslyze`](https://github.com/n
 
 All web applications should be deployed with a valid TLS certificate signed by a globally-trusted or corporate Certificate Authority (CA). Wildcard certificates should be avoided (see [*Wildcard Certs, Not Quite The Star* by Sean Wright](https://blog.sean-wright.com/wildcard-certs-not-quite-the-star/)).
 
+### Mutual TLS
+
+If the application uses TLS client certificates for authentication, review this functionality for the possibility of bypasses via untrusted certificates. Attempt to bypass authentication by supplying untrusted certificates which have matching identifiers to a valid certificate but are signed by unexpected parties (e.g. publicly-trusted S/MIME certificates, self-signed certificates, or certificates signed by an untrusted CA created by an attacker which matches the identifiers of the application's CA).
+
+A common architecture for mutual TLS involves using a TLS-terminating proxy to authenticate and strip the client certificate, then add the client's identifier in an HTTP header sent to the backend application. In this scenario, ensure that the user cannot supply a malicious header to bypass authentication or impersonate other users.
+
 ## Dependencies and patching
 
 > *OWASP – A9:2017*
