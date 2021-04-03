@@ -44,14 +44,14 @@ If the application is intended to be accessed through a load-balancer, security 
 
 ### Cookie security
 
-Verify that cookies are flagged `HTTPOnly` and `Secure` (unless
-reasonably required to be otherwise).
+Verify that cookies are flagged `Secure`. The `HttpOnly` attribute provides minor
+protections, and is optional but preferred.
 
-If possible, cookies should make use of the [`SameSite`
+Cookies should also make use of the [`SameSite`
 attribute](https://www.owasp.org/index.php/SameSite), which provides
-significant protections against CSRF attacks. As of September 2018,
-recent versions of all major browsers support this attribute (see
-<https://caniuse.com/#feat=same-site-cookie-attribute>).
+significant protections against CSRF attacks. As of 2020,
+recent versions of all major browsers have set the `SameSite` attribute to
+`lax` by default (see <https://caniuse.com/#feat=same-site-cookie-attribute>).
 
 ### Security headers
 
