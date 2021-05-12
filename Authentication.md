@@ -104,7 +104,13 @@ issues:
 -   Common issues with implementations of standards (e.g. [SAML Signature
     Wrapping](https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/somorovsky))
 
-Sites making use of OAuth must take extreme care to strictly validate redirect URLs (both in the `redirect_uri` OAuth parameter and throughout the application), or risk leaking authentication tokens to attacker-controlled sites via uncontrolled redirects.
+Sites making use of OAuth must take extreme care to strictly validate redirect URLs
+(both in the `redirect_uri` OAuth parameter and throughout the application), or risk
+leaking authentication tokens to attacker-controlled sites via uncontrolled redirects.
+In addition, ensure that CSRF vulnerabilities are prevented via validation of the `state`
+parameter; otherwise, an attacker could potentially log in a user to an existing account
+or link an existing account to an attacker-controlled account on the identity provider,
+thus gaining access to the victim's data.
 
 For more information, see:
 
