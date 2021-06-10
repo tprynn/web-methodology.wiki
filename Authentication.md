@@ -85,7 +85,7 @@ authentication. All account management functions should:
 
 If the application offers multi-factor authentication, audit the
 implementation to ensure that no authentication stage can be skipped or
-bypassed.
+bypassed. See [*Testing Two-Factor Authentication* by aschmitz](https://research.nccgroup.com/2021/06/10/testing-two-factor-authentication/).
 
 ### Impersonation
 
