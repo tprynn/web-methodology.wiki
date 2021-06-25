@@ -33,16 +33,6 @@ Web browsers rely on the HTTP Content-Type header to determine how to handle res
 
 Check that all responses from the web application have a correct, valid Content-Type header. If an incorrect content type is returned, attempt to insert HTML into the response in order to cause XSS.
 
-### `Window.postMessage()`
-
-Via client-side JavaScript, an application can opt-in to receiving cross-window messages from the [`Window.postMessage()` API](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage). If the received message is handled unsafely, DOM XSS or other vulnerabilities can occur. Audit listeners in the application's JavaScript for safe handling of cross-window messages: 
-
-~~~
-window.addEventListener("message", ...
-~~~
-
-The received message contains a trusted origin parameter which should be used to determine whether the source of the message is valid, in order to prevent messages from malicious or unexpected sites from reaching application logic.
-
 
 ## Cross Site Requests
 
@@ -75,6 +65,16 @@ A websocket is a real-time communication channel between a client (generally, a 
 If the application uses websockets for any functionality, verify that it checks the Origin header on the websocket connection request. If the origin is not checked, a connection can be opened from a malicious page in a user's browser and exploited similarly to CSRF.
 
 Websocket functionality should also be audited for standard [[Authentication]], [[Authorization]], and [[Input Handling]] vulnerabilities.
+
+### `Window.postMessage()`
+
+Via client-side JavaScript, an application can opt-in to receiving cross-window messages from the [`Window.postMessage()` API](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage). If the received message is handled unsafely, DOM XSS or other vulnerabilities can occur. Audit listeners in the application's JavaScript for safe handling of cross-window messages: 
+
+~~~
+window.addEventListener("message", ...
+~~~
+
+The received message contains a trusted origin parameter which should be used to determine whether the source of the message is valid, in order to prevent messages from malicious or unexpected sites from reaching application logic.
 
 ## Miscellaneous
 
