@@ -275,14 +275,9 @@ cause excessive processing time or application outages. These types of
 issues include, but are not limited to:
 
 -   Unsafe regular expressions ([OWASP](https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS))
-
 -   Server-side file handling
-
--   Computationally-expensive functions without appropriate rate
-    limiting
-
--   Usage of business processes in unexpected ways to deny service to
-    other users
+-   Computationally-expensive functions without appropriate rate limiting
+-   Usage of business processes in unexpected ways to deny service to other users
 
 ### HTTP request smuggling
 
