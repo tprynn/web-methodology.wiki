@@ -59,7 +59,7 @@ Verify that the following HTTP headers are returned on all responses:
 
 -   [`Strict-Transport-Security`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security)
 -   [`X-Frame-Options: SAMEORIGIN`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options) or [CSP `frame-ancestors`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/frame-ancestors)
--   [`Content-Type-Options: nosniff`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options)
+-   [`X-Content-Type-Options: nosniff`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options)
 
 The [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) and
 [Referrer Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy)
@@ -69,8 +69,12 @@ headers should also be audited.
 
 Every HTTP response should contain a Content-Type header specifying the
 correct, valid [MIME type](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types).
+Serving an incorrect Content-Type for a response that includes user input can often result in XSS.
 
-
+Additionally, the browser security feature [CORB](https://chromium.googlesource.com/chromium/src/+/refs/heads/main/services/network/cross_origin_read_blocking_explainer.md)
+is significantly strengthened when an application specifies `X-Content-Type-Options: nosniff`
+and serves the correct Content-Type. As a consequence of this, JavaScript should generally not be dynamically generated,
+and sensitive data such as cookies or tokens should never be returned directly in the body of a script.
 
 ## Next Section
 
