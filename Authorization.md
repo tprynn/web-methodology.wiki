@@ -20,7 +20,7 @@ If the application supports organizational features, use accounts in two separat
 
 Applications frequently use the actual name or key of an object when returning or modifying data for that object. Because non-malicious users will never attempt to directly access objects they do not have access to, authorization controls for these types of routes are often overlooked. However, if an attacker can guess or steal valid identifiers, they can abuse this lack of authorization to retrieve or modify information for the relevant object. This vulnerability is known as an Insecure Direct Object Reference (IDOR).
 
-For each route that takes a parameter referring to the absolute identity of an object, verify that the route authorizes both the general role of the user and the ability of the user to perform the relevant action for the targeted object.
+For each route that takes a parameter referring to the absolute identity of an object, verify that the route authorizes both the general role of the user and the ability of the user to perform the relevant action for the targeted object. This should be the case even if the identifier is unguessable, as explained in [*Toxic Tokens: Using UUIDs for Authorization is Dangerous* by Tanner Prynn](https://research.nccgroup.com/2021/05/10/using-uuids-for-authorization-is-dangerous-even-if-theyre-cryptographically-random/).
 
 
 
