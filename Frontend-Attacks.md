@@ -93,8 +93,7 @@ user controls it.
 If possible, the application should not create emails using
 user-controlled input. Instead, use static templates for emails from the
 application. If the application includes user-controlled input in emails
-to arbitrary users, check that input is validated using a whitelist
-approach.
+to arbitrary users, input should be validated or sanitized.
 
 ### Framing and clickjacking
 
