@@ -32,7 +32,7 @@ managers.
 
 Passwords must be hashed using an appropriate algorithm before being
 stored. `bcrypt` is a widely available and secure option (configure
-for cost 9 or greater). Other options are discussed in
+for cost 9 or greater). PBKDF2 is no longer recommended. Other options are discussed in
 [*Minimum Password Settings* by Steve Thomas](https://tobtu.com/minimum-password-settings/).
 
 ### Password strength
