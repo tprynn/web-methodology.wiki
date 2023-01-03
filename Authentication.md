@@ -31,11 +31,9 @@ managers.
 ### Password hashing
 
 Passwords must be hashed using an appropriate algorithm before being
-stored. Acceptable algorithms include:
-
-- Bcrypt (cost 12 or greater)
-- Scrypt (default parameters)
-- PBKDF2 (greater than 100,000 iterations)
+stored. `bcrypt` is a widely available and secure option (configure
+for cost 9 or greater). Other options are discussed in
+[*Minimum Password Settings* by Steve Thomas](https://tobtu.com/minimum-password-settings/).
 
 ### Password strength
 
