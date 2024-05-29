@@ -1,4 +1,4 @@
-Web Application Security Assessment Methodology by [@tannerprynn](https://twitter.com/tannerprynn)
+Web Application Security Assessment Methodology by [@tannerprynn](https://infosec.exchange/@tannerprynn)
 
 Also: [Google Sheets version for test tracking](https://docs.google.com/spreadsheets/d/1cvBHKoyowHbyrS0sKpjbkrqrSCW0OMk6ld-dr_Id-y0/edit)
 
