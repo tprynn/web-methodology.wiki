@@ -116,6 +116,7 @@ For more information, see:
 * [*Penetration Tester's Guide to Evaluating OAuth 2.0* by Maxfield Chen](https://maxfieldchen.com/posts/2020-05-17-penetration-testers-guide-oauth-2.html)
 * [*OAuth 2.0 authentication vulnerabilities* on Portswigger's Web Security Academy](https://portswigger.net/web-security/oauth)
 * [*OAuth 2.0 Security Best Current Practice*](https://tools.ietf.org/html/draft-ietf-oauth-security-topics).
+* [*Common OAuth Vulnerabilities* by Jose Catalan and Szymon Drosdzol](https://blog.doyensec.com/2025/01/30/oauth-common-vulnerabilities.html)
 
 ## Session Management
 
