@@ -225,14 +225,10 @@ code further into the application's logic.
 
 The challenge comes in accounting for the range of valid inputs you can encounter
 in real world usage. Most non-trivial applications will have some features where
-arbitrary user input can be entered and it is not possible to limit the input to
-only a known set of values. 
-
-An application's codebase should use consistent safe patterns regardless of
-whether the input is malicious. If an input is not validated, but there is no
-unsafe handling of that input, no vulnerability exists. On the other hand, if
-the code is vulnerable but protected by an earlier input validation, this doesn't
-account for unexpected bypasses of the validation logic or future code changes.
+it is not possible to limit the input to only a known set of values, so the
+application's codebase must be safe regardless of whether the input is malicious.
+Findings should generally be reported when there is exploitable code,
+with less influence from the presence or lack of input validation.
 
 ### Input allowlisting
 
