@@ -218,9 +218,25 @@ blog](https://www.netsparker.com/blog/web-security/server-side-request-forgery-v
 
 ## Data Validation and Bypasses
 
+Data Validation or Input Validation refers to the practice of checking for
+valid input at the time it is received, before further processing. In many cases,
+thorough input validation could prevent malicious input from reaching vulnerable
+code further into the application's logic.
+
+The challenge comes in accounting for the range of valid inputs you can encounter
+in real world usage. Most non-trivial applications will have some features where
+arbitrary user input can be entered and it is not possible to limit the input to
+only a known set of values. 
+
+An application's codebase should use consistent safe patterns regardless of
+whether the input is malicious. If an input is not validated, but there is no
+unsafe handling of that input, no vulnerability exists. On the other hand, if
+the code is vulnerable but protected by an earlier input validation, this doesn't
+account for unexpected bypasses of the validation logic or future code changes.
+
 ### Input allowlisting
 
-Verify that, wherever possible, input is validated using an allowlist of
+Verify that, where possible, input is validated using an allowlist of
 acceptable values. For instance, a parameter for the current year can be
 validated to accept only 4 consecutive digits using a regular
 expression like `^\d\d\d\d$`.
